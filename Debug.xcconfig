@@ -1,0 +1,3 @@
+#include? "Generated.xcconfig"
+// This file is intentionally minimal to satisfy includes from other xcconfig files.
+// If your build generates settings, they can be written here.
