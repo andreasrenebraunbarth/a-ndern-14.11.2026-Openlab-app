@@ -1,0 +1,425 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		102049A5DB9548A2826C7CB8 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3EED78DD54845B1988EA78A /* ContentView.swift */; };
+		1417DF94CF3449A187364C36 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ED492AA954145D6AD676DD4 /* Models.swift */; };
+		1E419B1917864D85A48755D9 /* DoorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C188CB18D894FDDB0845D7F /* DoorView.swift */; };
+		796AB5B319474FD19936EE63 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27DA8472E63543F2970102D5 /* CalendarView.swift */; };
+		8A358376303DE912003AE328 /* musik.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A358375303DE912003AE328 /* musik.swift */; };
+		8A358378303E0AE3003AE328 /* user.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A358377303E0AD3003AE328 /* user.swift */; };
+		8A35837A303E13E3003AE328 /* PrivacyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A358379303E13E3003AE328 /* PrivacyView.swift */; };
+		8A35837C303E1487003AE328 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A35837B303E1487003AE328 /* SettingsView.swift */; };
+		8AB7D976304035430026DA69 /* File.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AB7D975304035430026DA69 /* File.swift */; };
+		8AB7D978304035E10026DA69 /* GetraenkeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AB7D977304035E10026DA69 /* GetraenkeView.swift */; };
+		8AD41F7B3040592B004513A4 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AD41F7A3040592A004513A4 /* LoginView.swift */; };
+		A18B98E282BE438CB2BA0AEB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F2993E408C8E4C12B2F4BA60 /* Assets.xcassets */; };
+		B475D62AEF824619ADE97ADD /* WikiView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C37B9BBF7464EE3B90D070F /* WikiView.swift */; };
+		CA702428C0C842AF97BC55A4 /* MembersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E050987F9F0415E898DFA7C /* MembersView.swift */; };
+		FED4FA655D2E4337A86B1EC2 /* OpenLabAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85C7ABFA2C8D4251AD7D1E9D /* OpenLabAppApp.swift */; };
+		CE0000000000000000000002 /* airlockng_lab.cer in Resources */ = {isa = PBXBuildFile; fileRef = CE0000000000000000000001 /* airlockng_lab.cer */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		149393465D90448F904A088F /* Openlab.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Openlab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		27DA8472E63543F2970102D5 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		6C37B9BBF7464EE3B90D070F /* WikiView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiView.swift; sourceTree = "<group>"; };
+		6E050987F9F0415E898DFA7C /* MembersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MembersView.swift; sourceTree = "<group>"; };
+		85C7ABFA2C8D4251AD7D1E9D /* OpenLabAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenLabAppApp.swift; sourceTree = "<group>"; };
+		8A358375303DE912003AE328 /* musik.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = musik.swift; sourceTree = "<group>"; };
+		8A358377303E0AD3003AE328 /* user.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = user.swift; sourceTree = "<group>"; };
+		8A358379303E13E3003AE328 /* PrivacyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyView.swift; sourceTree = "<group>"; };
+		8A35837B303E1487003AE328 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		8A47BEB930716827002008FF /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		8A47BEBA30716827002008FF /* DoorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoorView.swift; sourceTree = "<group>"; };
+		8A47BEBB30716827002008FF /* File.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = File.swift; sourceTree = "<group>"; };
+		8A47BEBC30716827002008FF /* GetraenkeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetraenkeView.swift; sourceTree = "<group>"; };
+		8A47BEBD30716827002008FF /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		8A47BEBE30716827002008FF /* MembersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MembersView.swift; sourceTree = "<group>"; };
+		8A47BEBF30716827002008FF /* musik.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = musik.swift; sourceTree = "<group>"; };
+		8A47BEC030716827002008FF /* PrivacyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyView.swift; sourceTree = "<group>"; };
+		8A47BEC130716827002008FF /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		8A47BEC230716827002008FF /* user.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = user.swift; sourceTree = "<group>"; };
+		8A47BEC330716827002008FF /* WikiView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiView.swift; sourceTree = "<group>"; };
+		8A47BEC530716827002008FF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8A47BEC630716827002008FF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8A47BEC730716827002008FF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8A47BEC830716827002008FF /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		8A47BEC930716827002008FF /* OpenLabAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenLabAppApp.swift; sourceTree = "<group>"; };
+		8A47BECB3071688A002008FF /* Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Debug.xcconfig; sourceTree = "<group>"; };
+		8A47BECC307168A3002008FF /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
+		8A47BECD30716938002008FF /* Generated.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Generated.xcconfig; sourceTree = "<group>"; };
+		8AB7D975304035430026DA69 /* File.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = File.swift; sourceTree = "<group>"; };
+		8AB7D977304035E10026DA69 /* GetraenkeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetraenkeView.swift; sourceTree = "<group>"; };
+		8AD41F7A3040592A004513A4 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		8C188CB18D894FDDB0845D7F /* DoorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoorView.swift; sourceTree = "<group>"; };
+		9ED492AA954145D6AD676DD4 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		D3EED78DD54845B1988EA78A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F2993E408C8E4C12B2F4BA60 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FF0000000000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		CE0000000000000000000001 /* airlockng_lab.cer */ = {isa = PBXFileReference; lastKnownFileType = file; path = airlockng_lab.cer; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		16AB948058B64F7CAC37405D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4007E1A7FAA8425E87E9B781 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				149393465D90448F904A088F /* Openlab.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8A47BEB830716827002008FF /* Models */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		8A47BEC430716827002008FF /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				8A47BEB930716827002008FF /* CalendarView.swift */,
+				8A47BEBA30716827002008FF /* DoorView.swift */,
+				8A47BEBB30716827002008FF /* File.swift */,
+				8A47BEBC30716827002008FF /* GetraenkeView.swift */,
+				8A47BEBD30716827002008FF /* LoginView.swift */,
+				8A47BEBE30716827002008FF /* MembersView.swift */,
+				8A47BEBF30716827002008FF /* musik.swift */,
+				8A47BEC030716827002008FF /* PrivacyView.swift */,
+				8A47BEC130716827002008FF /* SettingsView.swift */,
+				8A47BEC230716827002008FF /* user.swift */,
+				8A47BEC330716827002008FF /* WikiView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		8A47BECA30716827002008FF /* OpenLabApp */ = {
+			isa = PBXGroup;
+			children = (
+				8A47BEB830716827002008FF /* Models */,
+				8A47BEC430716827002008FF /* Views */,
+				8A47BEC530716827002008FF /* Assets.xcassets */,
+				8A47BEC630716827002008FF /* ContentView.swift */,
+				8A47BEC730716827002008FF /* Info.plist */,
+				8A47BEC830716827002008FF /* Models.swift */,
+				8A47BEC930716827002008FF /* OpenLabAppApp.swift */,
+			);
+			path = OpenLabApp;
+			sourceTree = "<group>";
+		};
+		B693DAEB6EF34029B5781E56 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				8A358377303E0AD3003AE328 /* user.swift */,
+				6E050987F9F0415E898DFA7C /* MembersView.swift */,
+				8A358375303DE912003AE328 /* musik.swift */,
+				8A35837B303E1487003AE328 /* SettingsView.swift */,
+				8A358379303E13E3003AE328 /* PrivacyView.swift */,
+				8AD41F7A3040592A004513A4 /* LoginView.swift */,
+				8C188CB18D894FDDB0845D7F /* DoorView.swift */,
+				27DA8472E63543F2970102D5 /* CalendarView.swift */,
+				6C37B9BBF7464EE3B90D070F /* WikiView.swift */,
+				8AB7D975304035430026DA69 /* File.swift */,
+				8AB7D977304035E10026DA69 /* GetraenkeView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E853264B88794039ACED8A30 = {
+			isa = PBXGroup;
+			children = (
+				F5DBA15B4E6E4D87BDC0F17A /* OpenLabApp */,
+				4007E1A7FAA8425E87E9B781 /* Products */,
+				8A47BECA30716827002008FF /* OpenLabApp */,
+				8A47BECB3071688A002008FF /* Debug.xcconfig */,
+				8A47BECC307168A3002008FF /* Release.xcconfig */,
+				8A47BECD30716938002008FF /* Generated.xcconfig */,
+			);
+			sourceTree = "<group>";
+		};
+		F5DBA15B4E6E4D87BDC0F17A /* OpenLabApp */ = {
+			isa = PBXGroup;
+			children = (
+				85C7ABFA2C8D4251AD7D1E9D /* OpenLabAppApp.swift */,
+				D3EED78DD54845B1988EA78A /* ContentView.swift */,
+				9ED492AA954145D6AD676DD4 /* Models.swift */,
+				B693DAEB6EF34029B5781E56 /* Views */,
+				F2993E408C8E4C12B2F4BA60 /* Assets.xcassets */,
+				FF0000000000000000000001 /* Info.plist */,
+				CE0000000000000000000001 /* airlockng_lab.cer */,
+			);
+			path = OpenLabApp;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E66FCB33D976474897EFF799 /* OpenLabApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D92EDFFA3CB4D34892DA7F5 /* Build configuration list for PBXNativeTarget "OpenLabApp" */;
+			buildPhases = (
+				C58519C570B84CFAA82AB674 /* Sources */,
+				16AB948058B64F7CAC37405D /* Frameworks */,
+				84F1C1C71A084315962649B5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OpenLabApp;
+			productName = OpenLabApp;
+			productReference = 149393465D90448F904A088F /* Openlab.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3D41EE77146B440DA22F03E8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					E66FCB33D976474897EFF799 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 612E658803454B27AFF3B5EE /* Build configuration list for PBXProject "OpenLabApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = de;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				de,
+				Base,
+			);
+			mainGroup = E853264B88794039ACED8A30;
+			productRefGroup = 4007E1A7FAA8425E87E9B781 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E66FCB33D976474897EFF799 /* OpenLabApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		84F1C1C71A084315962649B5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A18B98E282BE438CB2BA0AEB /* Assets.xcassets in Resources */,
+				CE0000000000000000000002 /* airlockng_lab.cer in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C58519C570B84CFAA82AB674 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FED4FA655D2E4337A86B1EC2 /* OpenLabAppApp.swift in Sources */,
+				8AB7D976304035430026DA69 /* File.swift in Sources */,
+				102049A5DB9548A2826C7CB8 /* ContentView.swift in Sources */,
+				1417DF94CF3449A187364C36 /* Models.swift in Sources */,
+				CA702428C0C842AF97BC55A4 /* MembersView.swift in Sources */,
+				1E419B1917864D85A48755D9 /* DoorView.swift in Sources */,
+				8A358378303E0AE3003AE328 /* user.swift in Sources */,
+				796AB5B319474FD19936EE63 /* CalendarView.swift in Sources */,
+				8AD41F7B3040592B004513A4 /* LoginView.swift in Sources */,
+				B475D62AEF824619ADE97ADD /* WikiView.swift in Sources */,
+				8A358376303DE912003AE328 /* musik.swift in Sources */,
+				8A35837A303E13E3003AE328 /* PrivacyView.swift in Sources */,
+				8A35837C303E1487003AE328 /* SettingsView.swift in Sources */,
+				8AB7D978304035E10026DA69 /* GetraenkeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		152D7A28807241B984AFAF6C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8A47BECC307168A3002008FF /* Release.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8C977C6DE9CF4897AD9A6196 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8A47BECC307168A3002008FF /* Release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NRD4L2MCC7;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OpenLabApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kidslab;
+				PRODUCT_NAME = Openlab;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BB18628A31704AFCA306FACC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8A47BECD30716938002008FF /* Generated.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FF9BBACC85854AE494ABB255 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8A47BECD30716938002008FF /* Generated.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NRD4L2MCC7;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OpenLabApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kidslab;
+				PRODUCT_NAME = Openlab;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1D92EDFFA3CB4D34892DA7F5 /* Build configuration list for PBXNativeTarget "OpenLabApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF9BBACC85854AE494ABB255 /* Debug */,
+				8C977C6DE9CF4897AD9A6196 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		612E658803454B27AFF3B5EE /* Build configuration list for PBXProject "OpenLabApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB18628A31704AFCA306FACC /* Debug */,
+				152D7A28807241B984AFAF6C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3D41EE77146B440DA22F03E8 /* Project object */;
+}
