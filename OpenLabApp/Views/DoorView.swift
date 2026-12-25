@@ -197,7 +197,9 @@ struct DoorView: View {
         }
         var req = URLRequest(url: url)
         req.httpMethod = "POST"
-        let creds = Data("\(username):\(token)".utf8).base64EncodedString()
+        let user = username.trimmingCharacters(in: .whitespacesAndNewlines)
+        let pass = token.trimmingCharacters(in: .whitespacesAndNewlines)
+        let creds = Data("\(user):\(pass)".utf8).base64EncodedString()
         req.setValue("Basic \(creds)", forHTTPHeaderField: "Authorization")
         return req
     }
@@ -210,15 +212,15 @@ struct DoorView: View {
             case .serverCertificateUntrusted, .serverCertificateHasBadDate,
                  .serverCertificateNotYetValid, .serverCertificateHasUnknownRoot,
                  .secureConnectionFailed:
-                return "TLS-Fehler (\(urlError.code.rawValue)) – evtl. ATS-Ausnahme in Info.plist nötig."
+                return "TLS-Fehler (\(urlError.code.rawValue)) – Server-Zertifikat geändert? airlockng_lab.cer aktualisieren."
             case .cannotFindHost, .dnsLookupFailed:
-                return "Server \(Self.host) nicht gefunden – im richtigen Netz?"
-            case .timedOut:
-                return "Zeitüberschreitung – Server nicht erreichbar."
+                return "Server \(Self.host) nicht gefunden – bitte ins Lab-WLAN wechseln."
+            case .timedOut, .cannotConnectToHost, .networkConnectionLost:
+                return "Server nicht erreichbar – bist du im Lab-WLAN? Falls ja: Einstellungen → Datenschutz → Lokales Netzwerk → OpenLab Augsburg einschalten."
             case .notConnectedToInternet:
-                return "Keine Netzwerkverbindung."
+                return "Keine Verbindung zum Lab-Netz – Lokales Netzwerk für die App erlaubt? (Einstellungen → Datenschutz → Lokales Netzwerk)"
             default:
-                break
+                return "\(urlError.localizedDescription) (Code \(urlError.code.rawValue))"
             }
         }
         return error.localizedDescription
@@ -226,7 +228,8 @@ struct DoorView: View {
 
     @MainActor
     private func buzzDoor(side: DoorSide) async {
-        guard !username.isEmpty, !token.isEmpty else {
+        guard !username.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty,
+              !token.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else {
             errorMessage = "Bitte zuerst Benutzername und Token in den Einstellungen eintragen."
             return
         }
